@@ -1,0 +1,143 @@
+* {
+  box-sizing: border-box;
+}
+
+html, body, ul, header p, .welcome-section h1, .welcome-section p, .blog, .blog-section {
+  margin: 0;
+}
+
+html, body, ul, header p, .welcome-section h1, .welcome-section p, .blog {
+  padding: 0;
+}
+
+body {
+  font-family: "Source Sans 3", sans-serif;
+}
+
+#welcome-section, header, ul, header div {
+  display: flex;
+}
+
+header, ul, header div {
+  justify-content: space-between;
+  align-items: center;
+}
+
+header div {
+  gap: 0.3rem;
+}
+
+header {
+  width: 100%;
+  padding: 1.25rem 1.8rem 1.25rem 1.8rem;
+}
+
+header p {
+  font-weight: bold;
+  font-size: 1rem;
+  font-family: 'Roboto', sans-serif;
+}
+
+header img {
+  height: 1.5rem;
+}
+
+ul {
+  list-style: none;
+  gap: 1.5em;
+}
+
+li {
+  font-weight: 500;
+  font-size: 0.7rem;
+  letter-spacing: 1px;
+}
+
+a {
+  text-decoration: none;
+  color: black;
+}
+
+#welcome-section {
+  background-image: url('article-image-hero.png');
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 6em 1.3em 2em;
+}
+
+.welcome-section {
+  color: white;
+  align-self: center;
+}
+
+.welcome-section span {
+  font-size: 0.7em;
+  font-weight: 100;
+}
+
+.welcome-section h1 {
+  font-size: 2rem;
+  margin: 0.3em 0;
+}
+
+.welcome-section p {
+  line-height: 1.5;
+  font-weight: 200;
+  font-size: 1rem;
+  width: 100%;
+}
+
+.img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.blogs {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-areas: 
+    "comp"
+    "ligh"
+    "lapt";
+  gap: 2em;
+  padding: 2em 1.3em 2em;
+}
+
+.blog-section {
+  margin: 0;
+}
+
+.comp {
+  grid-area: comp;
+}
+
+.ligh {
+  grid-area: ligh;
+}
+
+.lapt {
+  grid-area: lapt;
+}
+
+.blog-section span {
+  font-size: 0.75rem;
+  font-weight: 100;
+}
+
+.blog-section h2 {
+  font-size: 1.4rem;
+  margin-bottom: 0.5em;
+  margin: 0.6em 0 0;
+}
+
+.blog-section p {
+  line-height: 1.5;
+  font-weight: 200;
+  font-size: 0.9rem;
+}
+
+.view {
+  font-weight: 600;
+  text-decoration: underline;
+  text-align: center;
+}
